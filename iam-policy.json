@@ -34,6 +34,8 @@
                 "cloudfront:ListOriginAccessControls",
                 "cloudfront:CreateInvalidation",
                 "cloudfront:CreateFunction",
+                "cloudfront:UpdateFunction",
+                "cloudfront:GetFunction",
                 "cloudfront:DescribeFunction",
                 "cloudfront:PublishFunction",
                 "cloudfront:ListFunctions",
